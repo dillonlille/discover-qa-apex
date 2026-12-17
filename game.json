@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "title": "Apex Sprint GP (Discover QA)",
+  "tagline": "Start fourth in Scarlet. Take the cup in Red Mesa.",
+  "description": "Race three open-wheel rivals over three laps per circuit. Carry speed through Clover Park, switch direction by the boats at Port Azure and brake into Red Mesa’s linked hairpins.",
+  "about": "You drive Scarlet, the red car. Follow the gold steering arrows and drive the whole circuit to count a lap. The camera stays north-up. Every placing advances: earn 5, 3, 2 or 1 point. The highest total wins, with Red Mesa’s finishing order breaking ties. Press Start on the final standings for a fresh cup. Progress lasts for this session.",
+  "genres": [
+    "Racing"
+  ],
+  "tags": [
+    "Top-down",
+    "Formula racing",
+    "Single player"
+  ],
+  "controls": {
+    "Left / Right": "Steer relative to the car",
+    "A": "Accelerate; release to coast",
+    "B": "Brake for a tighter turn",
+    "Start": "Begin, pause, resume, advance or start a new cup"
+  },
+  "cover": "cover.png",
+  "createdAt": 1797041213,
+  "license": "MIT",
+  "id": "4973a61ffa88d0f139b5a565da05a53b",
+  "gameVersion": "0.0.1",
+  "rom": "build/game.gbc",
+  "kind": "gbdk",
+  "format": 2,
+  "romSha256": "f652a226e2f81a58265f883e3bafe521e0a7a1762d97fb77d41175666ff9f642",
+  "builtWith": {
+    "engine": "0.0.15-3d673649a72a",
+    "verified": false
+  },
+  "genresByUser": true,
+  "coverSha256": "5a7f971b91acb9ab48d396ebf7d5ab685e13ef6247ba22dbd66a12541db8cb4e",
+  "coverForBuild": "f652a226e2f81a58265f883e3bafe521e0a7a1762d97fb77d41175666ff9f642",
+  "updatedAt": 1797050584,
+  "author": "ThePickle31",
+  "sourceAvailable": true,
+  "romAvailable": true
+}
